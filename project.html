@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bali Travel</title>
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #d9e0db;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color:rgb(67, 76, 54) ;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      width: 100%;
+      padding: 20px;
+    }
+
+    .card {
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      margin-top: 20px;
+      font-size: 22px;
+      letter-spacing: 2px;
+      font-weight: 600;
+      color: #444;
+    }
+
+    .card button {
+      margin-top: 15px;
+      padding: 12px 30px;
+      border: 2px solid #444;
+      background: transparent;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card button:hover {
+      background: #444;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div><h1 style="text-align: center;">LICENCE TO LIVE</h1>
+  <div class="container">
+    <!-- <div><h1>LICENCE TO LIVE</h1></div> -->
+    <!-- Adventure -->
+    <div class="card">
+      <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=616,fit=crop/poveda6u7yb/trip-YrD0MaggKeTeMO10.png" alt="Adventure in Bali">
+      <h2>ADVENTURE</h2>
+      <button> <a href="http://127.0.0.1:5500/advanture.html">EXPLORE BALI</a></button>
+    </div>
+
+    <!-- Culture -->
+    <div class="card">
+      <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=616,fit=crop/poveda6u7yb/trip-AVLVeJZZ2jFNyXx4.png" alt="Culture in Bali">
+      <h2>CULTURE</h2>
+      <button><a href="http://127.0.0.1:5500/Culture.html">UNDERSTAND BALI</a></button>
+    </div>
+
+    <!-- Relaxation -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Relaxation in Bali">
+      <h2>RELAXATION</h2>
+      <button><a href="http://127.0.0.1:5500/Relax.html">RELAX IN BALI</a></button>
+    </div>
+  </div>
+  </div>
+</body>
+</html>
